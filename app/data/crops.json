@@ -1,0 +1,9 @@
+{
+  "wheat":{"aliases":["wheat","gehu","gehun","गेहूं","गेहूँ","गहू"],"name":{"en":"wheat","hi":"गेहूं","mr":"गहू"},"mandi":"Wheat"},
+  "rice":{"aliases":["rice","paddy","dhan","chawal","धान","चावल","भात","तांदूळ"],"name":{"en":"rice","hi":"धान","mr":"भात"},"mandi":"Paddy(Dhan)(Common)"},
+  "cotton":{"aliases":["cotton","kapas","kapus","कपास","कापूस","कापस"],"name":{"en":"cotton","hi":"कपास","mr":"कापूस"},"mandi":"Cotton"},
+  "soybean":{"aliases":["soybean","soyabean","soya","सोयाबीन"],"name":{"en":"soybean","hi":"सोयाबीन","mr":"सोयाबीन"},"mandi":"Soyabean"},
+  "onion":{"aliases":["onion","pyaz","pyaaj","kanda","प्याज","कांदा","कांदे"],"name":{"en":"onion","hi":"प्याज","mr":"कांदा"},"mandi":"Onion"},
+  "sugarcane":{"aliases":["sugarcane","sugar cane","ganna","गन्ना","ऊस"],"name":{"en":"sugarcane","hi":"गन्ना","mr":"ऊस"},"mandi":"Sugarcane"},
+  "tomato":{"aliases":["tomato","tamatar","टमाटर","टोमॅटो"],"name":{"en":"tomato","hi":"टमाटर","mr":"टोमॅटो"},"mandi":"Tomato","advice":false}
+}

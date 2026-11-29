@@ -1,0 +1,1 @@
+"""KisanSetu AI application package."""
